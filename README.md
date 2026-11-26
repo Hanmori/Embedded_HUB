@@ -33,13 +33,13 @@ DAP-Link参考的开源的，主控使用stm32f103c8t6引出了DIO、CLK和RST�
 
 信号走线也都采用了阻抗设计，4层板使用3313的层叠结构，网口100欧差分，usb90欧差分，sdio只做了等长。下面是使用SI9000计算的阻抗值，表层走线参考相邻层。
 
-<img width="500" alt="25caa9b5ec1e471f966a4bc82669e013" src="https://github.com/user-attachments/assets/658d2bf6-55ab-49d1-a78c-70109beb0247" />
-<img width="500" alt="533d61d29cb84a17a04a1139d2efb042" src="https://github.com/user-attachments/assets/b3256c87-9770-44b3-9d13-ed618abcf3e7" />
+<img width="800" alt="25caa9b5ec1e471f966a4bc82669e013" src="https://github.com/user-attachments/assets/658d2bf6-55ab-49d1-a78c-70109beb0247" />
+<img width="800" alt="533d61d29cb84a17a04a1139d2efb042" src="https://github.com/user-attachments/assets/b3256c87-9770-44b3-9d13-ed618abcf3e7" />
 
 然后就是DAP-Link的固件烧录，板子上预留了测试点可以使用1.27间距的探针进行下载烧录，下面是DAP-Link的开源地址可以自行编译，我自己编译的也放在了附件中。
 https://github.com/ARMmbed/DAPLink
 
-<img width="800" alt="微信图片_20260609213800_8_27" src="https://github.com/user-attachments/assets/b6bcd87d-910a-4abf-80f7-6a5a79849bdf" />
+<img width="500" alt="微信图片_20260609213800_8_27" src="https://github.com/user-attachments/assets/b6bcd87d-910a-4abf-80f7-6a5a79849bdf" />
 <img width="436" height="107" alt="微信图片_20260609212117_6_27" src="https://github.com/user-attachments/assets/5ee6e4e1-1689-4fc2-b216-a652b3acf150" />
 
 ## 注意事项
